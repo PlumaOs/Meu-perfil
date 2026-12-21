@@ -2,9 +2,18 @@
 
 Criador do **Pluma OS** 🪶 e do canal **DavizãoFFofc** 🎮
 
-## 🪶 Pluma OS
+## 🪶 Pluma OS 2.1 — nova versão!
 Sistema leve baseado em Debian 13 + XFCE, feito pra PC e notebook fraco rodar liso.
-👉 [Baixar a ISO](https://github.com/PlumaOs/pluma-os-iso/releases)
+
+**Novidades da 2.1:**
+- Papel de parede oficial novo
+- Atualizador automático, estilo Zorin
+- Busca de drivers que estão faltando
+- Bluetooth
+- Trocar ícones e barra: Windows, Apple, Chromebook e Celular
+- Correções de som e relógio
+
+👉 [Projeto no GitHub](https://github.com/PlumaOs/pluma-os-iso)
 📸 Novidades: [@Pluma__OS](https://instagram.com/Pluma__OS)
 ▶️ YouTube: [@PlumaOS](https://youtube.com/@PlumaOS)
 
